@@ -1,0 +1,5 @@
+../Middleware/Port/Src/fdcan_channel.c:31:6:FdcanChannel_InitializeSelected	1
+../Middleware/Port/Src/fdcan_channel.c:55:22:FdcanChannel_GetHandle	1
+../Middleware/Port/Src/fdcan_channel.c:79:6:FdcanChannel_IsSelectedHandle	1
+../Middleware/Port/Src/fdcan_channel.c:100:6:FdcanChannel_StopAndDeInit	3
+../Middleware/Port/Src/fdcan_channel.c:122:10:FdcanChannel_GetSelectedChannel	1

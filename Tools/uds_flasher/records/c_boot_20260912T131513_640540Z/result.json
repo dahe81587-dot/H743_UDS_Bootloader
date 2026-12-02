@@ -1,0 +1,195 @@
+{
+  "kind": "pc-isotp-to-real-c-boot-model",
+  "hardware_validated": false,
+  "actual_app_executed": false,
+  "cases": [
+    {
+      "name": "full_1",
+      "passed": true,
+      "result": {
+        "state": "committed_reset_ack",
+        "bytes": 11128,
+        "blocks": 44,
+        "crc32": "0x449D95C7",
+        "reset_ack_received": true,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": true,
+        "model_resets": 1,
+        "update_state": 6,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "full_2",
+      "passed": true,
+      "result": {
+        "state": "committed_reset_ack",
+        "bytes": 11128,
+        "blocks": 44,
+        "crc32": "0x449D95C7",
+        "reset_ack_received": true,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": true,
+        "model_resets": 1,
+        "update_state": 6,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "bsc_wrap",
+      "passed": true,
+      "result": {
+        "state": "committed_reset_ack",
+        "bytes": 66001,
+        "blocks": 260,
+        "crc32": "0x4AE55EF4",
+        "reset_ack_received": true,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": true,
+        "model_resets": 1,
+        "update_state": 6,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "after_erase",
+      "passed": true,
+      "result": {
+        "state": "intentional_stop_after_erase",
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": false,
+        "model_resets": 0,
+        "update_state": 2,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "after_block_2",
+      "passed": true,
+      "result": {
+        "state": "intentional_stop_after_block",
+        "blocks": 2,
+        "bytes": 508,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": false,
+        "model_resets": 0,
+        "update_state": 3,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "wrong_crc",
+      "passed": true,
+      "result": null,
+      "expected_nrc": 114,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": false,
+        "model_resets": 0,
+        "update_state": 7,
+        "actual_app_executed": false
+      }
+    }
+  ],
+  "passed": true,
+  "compiler_command": [
+    "C:\\ClionToolchains\\mingw64\\bin\\gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wno-format",
+    "-g",
+    "-DUDS_SYS=0",
+    "-DUDS_CUSTOM_MILLIS=1",
+    "-DUDS_TP_MTU=256",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tests\\host\\stage4_stubs",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\ThirdParty\\iso14229",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Shared\\Inc",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Core\\Inc",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\App\\Inc",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Middleware\\Port\\Inc",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\tests\\c_boot_bridge.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\App\\Src\\update_manager.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\App\\Src\\crc32.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Middleware\\Port\\Src\\iso14229_stm32_fdcan.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Middleware\\Port\\Src\\uds_request_guard.c",
+    "-lwinmm",
+    "-o",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\records\\c_boot_20260912T131513_640540Z\\c_boot_bridge.exe"
+  ],
+  "sources": {
+    "Tools\\uds_flasher\\tests\\c_boot_bridge.c": "120e73b8a076cc6d1952463b91f55bc076b46fbf861a9c894d607365ff47ad7e",
+    "H743_UDS_Boot\\App\\Src\\update_manager.c": "af1fa39669f292084402b8edb29ce82498f3ade7e03162ae3eec64557b90c32e",
+    "H743_UDS_Boot\\App\\Src\\crc32.c": "2c92a8690576e769a31b1ebb60ff9596767605616594b390e60b56fd995b6f31",
+    "H743_UDS_Boot\\Middleware\\Port\\Src\\iso14229_stm32_fdcan.c": "a8ef2472e7ddb0affa26b0c69456d2186be3812afa6919932e838bbac0c67371",
+    "H743_UDS_Boot\\Middleware\\Port\\Src\\uds_request_guard.c": "2dd636ebd244bd23ecaebde9fc3ff7a4698bb8ed93cb1996a296858621705dd4",
+    "Tests\\host\\test_stage6_image.c": "061224791730b7e4da33e06ef5a1cff6159051443ee1fdf47e05bbf0c36337cf",
+    "H743_UDS_Boot\\Core\\Src\\image_manager.c": "d1747691da64c03c1a2d4c1af32a2e860715bf907702da5938ffdab035b0e99b",
+    "H743_UDS_Boot\\App\\Src\\uds_server.c": "d0caecb5f34881fb22a183b6540e0ab5148840df9ff98d14eeb4e878e6573436",
+    "H743_UDS_Boot\\App\\Src\\uds_runtime.c": "a7ed760a0d0237752d16404380277c6f48a523f55f77a456c493c4498bdc5739",
+    "H743_UDS_Boot\\Middleware\\Port\\Src\\iso14229_vendor_build.c": "dd59bf59b03c040bd3b808fbfc2bbe310768f53ce8136e4b38695ce4e8c522cd",
+    "ThirdParty\\iso14229\\iso14229.c": "ff109f8d01ef725137cc5d6af146bca858cabdb6b75f461e4779bc1414b621b9",
+    "Tools\\uds_flasher\\verify_c_boot.py": "c0f25ec024e92d9ac69062965e4787b505df46b507d659e4b272378275639a16",
+    "Tools\\uds_flasher\\tests\\test_flasher.py": "15b1f286754f50410bd06492661c8212800097142754c1ee36f070a9106cdb78",
+    "Tests\\host\\stage4_stubs\\stm32h7xx_hal.h": "0d6c7226c45c059c6be253bac1bd1764fbe89653521d39f64fd600119b7799a6",
+    "ThirdParty\\iso14229\\iso14229.h": "6c7bb781b0adac6db75847d2c7e1198faa1564a08e82d1a3a24de7f98dd14419",
+    "Shared\\Inc\\boot_contract.h": "567d004516a56decbdcd928e5d3d02bb670938b451fcf934d98cf777ea427f64",
+    "Shared\\Inc\\image_format.h": "a864301bdd481f1cc22557fea326810912bffdaf1a27fd8f262da14ceae3f966",
+    "H743_UDS_Boot\\Core\\Inc\\boot_jump.h": "865db8121bc902eb19e530031deaaf11a56d6155d6d39a6a0c1e33f0f042244b",
+    "H743_UDS_Boot\\Core\\Inc\\boot_manager.h": "2582d334e98138a9f5191488cbd7c5fd470d0cec6956fb00d68e34052d792869",
+    "H743_UDS_Boot\\Core\\Inc\\boot_request.h": "0a3a6876d7bebf4220c3b083d78b9da4799cbc237a629a46dbd04aa5058e155b",
+    "H743_UDS_Boot\\Core\\Inc\\fdcan.h": "323d7a47f40d5b0a77e4b9c993f2a79d72f99c8d344692819b6e77cb312ade2f",
+    "H743_UDS_Boot\\Core\\Inc\\gpio.h": "e2d62f964a0b7f238384ed6a20a181d09df9647240a268dc547acf5b35099f74",
+    "H743_UDS_Boot\\Core\\Inc\\image_manager.h": "2b136c509edd63ac45e95460e86dbb8cb8807477d2b6d3a9da1072b5c42b5afd",
+    "H743_UDS_Boot\\Core\\Inc\\main.h": "e8a475f5809b72f26de35bafd76766a6d670749be61634e1771904cb6f2b1586",
+    "H743_UDS_Boot\\Core\\Inc\\stm32h7xx_hal_conf.h": "ec77fab327792c56afee3e1876a2d45bdbf29174f6a58df9b6f907333479f020",
+    "H743_UDS_Boot\\Core\\Inc\\stm32h7xx_it.h": "c9c4e82a8dd3f4e5a4a015f0c6308c5ed59878ec34d2214daa6b007841cf65fa",
+    "H743_UDS_Boot\\Core\\Inc\\watchdog_if.h": "f8cbbf201c2c1a1565078d4fe53eee6586e5355f94bb30471f1c0f957135bb00",
+    "H743_UDS_Boot\\App\\Inc\\can_if.h": "f3cbb3c0cae32372d7d63dd2c414f4298ef5d69f804554bd1c5068688427d53a",
+    "H743_UDS_Boot\\App\\Inc\\crc32.h": "d8678c370665a82f008c34e857e8d5a8b62b239172b8f4433ba07cc770cf8f05",
+    "H743_UDS_Boot\\App\\Inc\\flash_if.h": "86e3f6838d23f4404eb02b4b2f0b77d4a8eb1d846d30798e7eadf14c323e94b1",
+    "H743_UDS_Boot\\App\\Inc\\uds_runtime.h": "31d952a99f43a04c94109aaa388dda4b3883de0accb2861e0c74daea482a5b3d",
+    "H743_UDS_Boot\\App\\Inc\\uds_server.h": "fb61e5b94f4b083d96b942719158ea4d5662c339c0d3546d762c61abe042d4e1",
+    "H743_UDS_Boot\\App\\Inc\\update_manager.h": "49da9fb1ebf2352766e1367e63785e80eb9fb16058af8cbbc29b7f6b7c1ca77f",
+    "H743_UDS_Boot\\Middleware\\Port\\Inc\\fdcan_channel.h": "b3daae398ba55e715b8995f8996b0a6e558e5220756003ebb4abb9b1acb04408",
+    "H743_UDS_Boot\\Middleware\\Port\\Inc\\iso14229_stm32_fdcan.h": "68acc33ef3c068216fd1f89bb162fee1e7dc0d30468a748d822b8dff1ce30ff4",
+    "H743_UDS_Boot\\Middleware\\Port\\Inc\\uds_request_guard.h": "df30b5907a48763a053b636de6225853e522626f76ad265e1b36df12d0dbc951",
+    "Tools\\uds_flasher\\flasher\\core.py": "35ec6f30898b18d3171c650741406a67fc6cde773946a5ddf1e4d6c64e1391b1",
+    "Tools\\uds_flasher\\flasher\\zlg.py": "8ab2a6cad2b43a8524ce55a12e9f7fded97b2ab924b153facdd4981703238eaf",
+    "Tools\\uds_flasher\\flasher\\__init__.py": "215ba970c2039c74ce0e59f8f4beb26b8505df92db6a3076177ebbd1c8f2f355"
+  },
+  "image": {
+    "path": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_AppDemo\\Build\\Stage7\\Release\\H743_UDS_AppDemo.bin",
+    "size": 11128,
+    "crc32": "0x449D95C7",
+    "sha256": "d9f209157ca9704f01ca058fc90af32866db349fb63b6484f93402dc3c6b72e9"
+  },
+  "model_exe_sha256": "f13b267a4516d8225e43a27f18e967bcf44e276ebfaa74bfce778773baed3622"
+}

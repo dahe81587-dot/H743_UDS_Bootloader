@@ -1,0 +1,3 @@
+2026-09-05 21:40:48,561 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2026-09-05 21:40:48,695 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt
+2026-09-05 21:40:48,696 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connection refused: getsockopt

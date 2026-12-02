@@ -1,0 +1,8 @@
+../Core/Src/image_manager.c:23:13:ImageManager_IsStackPointerValid	24	static
+../Core/Src/image_manager.c:59:13:ImageManager_IsVectorValid	32	static
+../Core/Src/image_manager.c:105:24:ImageManager_ReadMetadata	16	static
+../Core/Src/image_manager.c:130:24:ImageManager_ValidateMetadata	24	static
+../Core/Src/image_manager.c:171:24:ImageManager_CalculateApplicationCrc	16	static
+../Core/Src/image_manager.c:203:24:ImageManager_CalculatePendingImageCrc	32	static
+../Core/Src/image_manager.c:252:24:ImageManager_Commit	56	static
+../Core/Src/image_manager.c:315:6:ImageManager_IsApplicationValid	88	static

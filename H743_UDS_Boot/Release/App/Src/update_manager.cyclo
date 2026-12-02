@@ -1,0 +1,13 @@
+../App/Src/update_manager.c:43:24:UpdateManager_Fail	3
+../App/Src/update_manager.c:74:24:UpdateManager_FlushProgramBuffer	3
+../App/Src/update_manager.c:109:6:UpdateManager_Init	4
+../App/Src/update_manager.c:147:17:UpdateManager_StartErase	1
+../App/Src/update_manager.c:184:6:UpdateManager_Task	5
+../App/Src/update_manager.c:231:17:UpdateManager_BeginDownload	4
+../App/Src/update_manager.c:277:17:UpdateManager_Write	10
+../App/Src/update_manager.c:364:17:UpdateManager_Verify	6
+../App/Src/update_manager.c:415:17:UpdateManager_Finish	6
+../App/Src/update_manager.c:463:6:UpdateManager_Abort	2
+../App/Src/update_manager.c:483:6:UpdateManager_IsBusy	2
+../App/Src/update_manager.c:499:16:UpdateManager_GetState	1
+../App/Src/update_manager.c:515:6:UpdateManager_GetStatus	2

@@ -1,0 +1,9 @@
+Offline CRC standard vectors: PASS
+image=E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\records\stage7\20260912_153324_476\artifacts\H743_UDS_AppDemo\Debug\H743_UDS_AppDemo.bin
+size=19536
+crc32=0x0E0B19D6
+uds_0x37_parameter=0E 0B 19 D6
+image=E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\records\stage7\20260912_153324_476\artifacts\H743_UDS_AppDemo\Release\H743_UDS_AppDemo.bin
+size=11128
+crc32=0x449D95C7
+uds_0x37_parameter=44 9D 95 C7

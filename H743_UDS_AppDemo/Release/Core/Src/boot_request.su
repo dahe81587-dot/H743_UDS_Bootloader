@@ -1,0 +1,8 @@
+../Core/Src/boot_request.c:65:13:BootRequest_CleanCache	0	static,ignoring_inline_asm
+../Core/Src/boot_request.c:86:13:BootRequest_Read	0	static,ignoring_inline_asm
+../Core/Src/boot_request.c:21:17:BootRequest_Crc32.constprop	12	static
+../Core/Src/boot_request.c:109:13:BootRequest_CopyIsValid	8	static
+../Core/Src/boot_request.c:128:6:BootRequest_IsValid	72	static
+../Core/Src/boot_request.c:178:6:BootRequest_Set	136	static
+../Core/Src/boot_request.c:210:6:BootRequest_Clear	0	static
+../Core/Src/boot_request.c:147:6:BootRequest_Consume	72	static

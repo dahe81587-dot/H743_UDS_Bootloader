@@ -1,0 +1,97 @@
+{
+  "kind": "pc-isotp-to-real-c-boot-model",
+  "hardware_validated": false,
+  "actual_app_executed": false,
+  "cases": [
+    {
+      "name": "full_1",
+      "passed": true,
+      "result": {
+        "state": "committed_reset_ack",
+        "bytes": 11128,
+        "blocks": 44,
+        "crc32": "0x449D95C7",
+        "reset_ack_received": true,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": true,
+        "model_resets": 1,
+        "update_state": 6,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "full_2",
+      "passed": true,
+      "result": {
+        "state": "committed_reset_ack",
+        "bytes": 11128,
+        "blocks": 44,
+        "crc32": "0x449D95C7",
+        "reset_ack_received": true,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": true,
+        "model_resets": 1,
+        "update_state": 6,
+        "actual_app_executed": false
+      }
+    },
+    {
+      "name": "bsc_wrap",
+      "passed": true,
+      "result": {
+        "state": "committed_reset_ack",
+        "bytes": 66001,
+        "blocks": 260,
+        "crc32": "0x4AE55EF4",
+        "reset_ack_received": true,
+        "app_execution_verified": false
+      },
+      "expected_nrc": null,
+      "model": {
+        "c_boot_model": true,
+        "boot_model_unchanged": true,
+        "image_admission_valid": true,
+        "model_resets": 1,
+        "update_state": 6,
+        "actual_app_executed": false
+      }
+    }
+  ],
+  "passed": false,
+  "compiler_command": [
+    "C:\\ClionToolchains\\mingw64\\bin\\gcc.exe",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wno-format",
+    "-g",
+    "-DUDS_SYS=0",
+    "-DUDS_CUSTOM_MILLIS=1",
+    "-DUDS_TP_MTU=256",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tests\\host\\stage4_stubs",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\ThirdParty\\iso14229",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Shared\\Inc",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Core\\Inc",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\App\\Inc",
+    "-IE:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Middleware\\Port\\Inc",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\tests\\c_boot_bridge.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\App\\Src\\update_manager.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\App\\Src\\crc32.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Middleware\\Port\\Src\\iso14229_stm32_fdcan.c",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Middleware\\Port\\Src\\uds_request_guard.c",
+    "-lwinmm",
+    "-o",
+    "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\records\\c_boot_20260912T130145_679973Z\\c_boot_bridge.exe"
+  ]
+}

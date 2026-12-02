@@ -1,0 +1,44 @@
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.730257, "kind": "uds", "direction": "tx", "data": "10 02"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.73221, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 10 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.775943, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 50 02 00 32 01 f4 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.775974, "kind": "uds", "direction": "rx", "data": "50 02 00 32 01 f4"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.77604, "kind": "session", "ecu_p2_s": 0.05, "ecu_p2star_s": 5.0, "host_p2_s": 0.2, "host_p2star_s": 5.2}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.777477, "kind": "uds", "direction": "tx", "data": "22 f1 80"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.777534, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 80 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.838618, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 12 62 f1 80 48 37 34", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.838661, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.854143, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 33 2d 55 44 53 2d 42", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.869197, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 4c 2d 30 2e 33 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.869232, "kind": "uds", "direction": "rx", "data": "62 f1 80 48 37 34 33 2d 55 44 53 2d 42 4c 2d 30 2e 33"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.869269, "kind": "stage", "name": "安全解锁前"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.869291, "kind": "uds", "direction": "tx", "data": "27 01"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.869311, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 27 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.901618, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "03 7f 27 37 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.901649, "kind": "uds", "direction": "rx", "data": "7f 27 37"}
+{"utc": "2026-09-12T13:17:47Z", "elapsed_s": 0.901694, "kind": "security_wait", "retry": 1}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.402302, "kind": "uds", "direction": "tx", "data": "3e 00"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.402384, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 3e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.404848, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 7e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.404867, "kind": "uds", "direction": "rx", "data": "7e 00"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.901895, "kind": "uds", "direction": "tx", "data": "3e 00"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.901974, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 3e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.904444, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 7e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.904463, "kind": "uds", "direction": "rx", "data": "7e 00"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.904489, "kind": "uds", "direction": "tx", "data": "27 01"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.904506, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 27 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.964255, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 67 01 9e 37 7c 1b 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.964288, "kind": "uds", "direction": "rx", "data": "67 01 9e 37 7c 1b"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.964368, "kind": "uds", "direction": "tx", "data": "27 02 dc 9e 4f 0d"}
+{"utc": "2026-09-12T13:17:48Z", "elapsed_s": 1.964393, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "06 27 02 dc 9e 4f 0d 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.025829, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 67 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.025863, "kind": "uds", "direction": "rx", "data": "67 02"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.025903, "kind": "stage", "name": "擦除 APP 与元数据前（破坏旧 APP）"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.025919, "kind": "uds", "direction": "tx", "data": "31 01 ff 00"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.025943, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "04 31 01 ff 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.103749, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "03 7f 31 78 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.103781, "kind": "uds", "direction": "rx", "data": "7f 31 78"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.103816, "kind": "pending", "sid": "0x31"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.276507, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "04 71 01 ff 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.276537, "kind": "uds", "direction": "rx", "data": "71 01 ff 00"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.276571, "kind": "stage", "name": "擦除完成；0x34 前"}
+{"utc": "2026-09-12T13:17:49Z", "elapsed_s": 2.276591, "kind": "result", "case": "after_erase", "result": {"state": "intentional_stop_after_erase", "app_execution_verified": false}, "expected_nrc": null}

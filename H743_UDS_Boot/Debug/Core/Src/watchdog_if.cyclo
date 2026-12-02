@@ -1,0 +1,7 @@
+../Core/Src/watchdog_if.c:27:6:Watchdog_Init	1
+../Core/Src/watchdog_if.c:57:6:Watchdog_Feed	5
+../Core/Src/watchdog_if.c:101:6:Watchdog_Task	5
+../Core/Src/watchdog_if.c:127:6:Watchdog_BeginLongOperation	2
+../Core/Src/watchdog_if.c:145:6:Watchdog_EndLongOperation	1
+../Core/Src/watchdog_if.c:163:6:Watchdog_SetServiceEnabled	4
+../Core/Src/watchdog_if.c:186:6:Watchdog_GetStatus	2

@@ -1,0 +1,1 @@
+../Core/Src/boot_jump.c:27:6:BootJump_ToApplication	24	static,ignoring_inline_asm

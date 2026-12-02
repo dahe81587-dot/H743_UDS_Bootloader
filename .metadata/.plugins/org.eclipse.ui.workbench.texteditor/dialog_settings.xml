@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="UDSReq_t"/>
+			<item value="evaluateServiceResponse"/>
+			<item value="UDSServerPoll"/>
+			<item value="UDSRDBIArgs_t"/>
+			<item value="kSID_CLEAR_DIAGNOSTIC_INFORMATION"/>
+			<item value="arg"/>
+			<item value="EmitEvent"/>
+			<item value="UDSServerInit"/>
+		</list>
+	</section>
+</section>

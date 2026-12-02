@@ -1,0 +1,10 @@
+16:22:39 **** Incremental Build of configuration Debug for project H743_UDS_Boot ****
+make -j24 all 
+arm-none-eabi-size  H743_UDS_Boot.elf 
+   text	   data	    bss	    dec	    hex	filename
+  52364	    108	   3884	  56356	   dc24	H743_UDS_Boot.elf
+Finished building: default.size.stdout
+ 
+
+16:22:40 Build Finished. 0 errors, 0 warnings. (took 464ms)
+

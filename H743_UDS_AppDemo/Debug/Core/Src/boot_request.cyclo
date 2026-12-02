@@ -1,0 +1,9 @@
+../Core/Src/boot_request.c:21:17:BootRequest_Crc32	4
+../Core/Src/boot_request.c:47:13:BootRequest_InvalidateCache	4
+../Core/Src/boot_request.c:65:13:BootRequest_CleanCache	4
+../Core/Src/boot_request.c:86:13:BootRequest_Read	2
+../Core/Src/boot_request.c:109:13:BootRequest_CopyIsValid	4
+../Core/Src/boot_request.c:128:6:BootRequest_IsValid	1
+../Core/Src/boot_request.c:147:6:BootRequest_Consume	3
+../Core/Src/boot_request.c:178:6:BootRequest_Set	3
+../Core/Src/boot_request.c:210:6:BootRequest_Clear	2

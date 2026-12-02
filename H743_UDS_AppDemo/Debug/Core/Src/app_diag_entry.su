@@ -1,0 +1,6 @@
+../Core/Src/app_diag_entry.c:31:13:AppDiag_CanOperate	56	static
+../Core/Src/app_diag_entry.c:51:13:AppDiag_Send	72	static
+../Core/Src/app_diag_entry.c:85:13:AppDiag_Reject	24	static
+../Core/Src/app_diag_entry.c:104:13:AppDiag_HandleFrame	24	static
+../Core/Src/app_diag_entry.c:170:6:AppDiag_Init	48	static
+../Core/Src/app_diag_entry.c:207:6:AppDiag_Task	128	static

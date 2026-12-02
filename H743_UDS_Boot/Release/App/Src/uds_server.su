@@ -1,0 +1,6 @@
+../App/Src/uds_server.c:167:17:UdsServer_ReadU32Be	0	static
+../App/Src/uds_server.c:101:13:UdsServer_UpdateSecurityDelay	0	static
+../App/Src/uds_server.c:805:6:UdsServer_Init	8	static
+../App/Src/uds_server.c:829:6:UdsServer_Task	8	static
+../App/Src/uds_server.c:862:10:UdsServer_HandleEvent	96	static,ignoring_inline_asm
+../App/Src/uds_server.c:928:10:UdsServer_CalculateDevelopmentKey	0	static

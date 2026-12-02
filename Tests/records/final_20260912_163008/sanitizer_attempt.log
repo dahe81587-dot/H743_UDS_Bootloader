@@ -1,0 +1,8 @@
+C:/ClionToolchains/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/8.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot find -lasan
+C:/ClionToolchains/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/8.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot find -lubsan
+collect2.exe: error: ld returned 1 exit status
+Exception: E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\host\run_stage6.ps1:55
+Line |
+  55 |  … CODE -ne 0) { throw "Legacy regression failed: $LASTEXITCODE" } # 历史功 …
+     |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Legacy regression failed: 1

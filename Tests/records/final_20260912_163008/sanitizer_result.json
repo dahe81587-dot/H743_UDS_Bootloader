@@ -1,0 +1,7 @@
+{
+  "Status": "FAIL",
+  "Sanitize": true,
+  "FailedAt": "2026-09-12T16:43:02.8235216+08:00",
+  "Error": "Legacy regression failed: 1",
+  "PassedCases": []
+}

@@ -1,0 +1,6 @@
+../Core/Src/app_diag_entry.c:31:13:AppDiag_CanOperate	4
+../Core/Src/app_diag_entry.c:51:13:AppDiag_Send	8
+../Core/Src/app_diag_entry.c:85:13:AppDiag_Reject	1
+../Core/Src/app_diag_entry.c:104:13:AppDiag_HandleFrame	15
+../Core/Src/app_diag_entry.c:170:6:AppDiag_Init	4
+../Core/Src/app_diag_entry.c:207:6:AppDiag_Task	21

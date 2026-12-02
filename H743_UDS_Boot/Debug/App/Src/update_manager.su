@@ -1,0 +1,14 @@
+../App/Src/update_manager.c:43:24:UpdateManager_Fail	16	static
+../App/Src/update_manager.c:74:24:UpdateManager_FlushProgramBuffer	8	static
+../App/Src/update_manager.c:109:6:UpdateManager_Init	48	static
+../App/Src/update_manager.c:147:17:UpdateManager_StartErase	32	static
+../App/Src/update_manager.c:184:6:UpdateManager_Task	16	static
+../App/Src/update_manager.c:223:6:UpdateManager_AbortUnstartedErase	8	static
+../App/Src/update_manager.c:247:17:UpdateManager_BeginDownload	16	static
+../App/Src/update_manager.c:293:17:UpdateManager_Write	32	static
+../App/Src/update_manager.c:380:17:UpdateManager_Verify	24	static
+../App/Src/update_manager.c:431:17:UpdateManager_Finish	40	static
+../App/Src/update_manager.c:479:6:UpdateManager_Abort	8	static
+../App/Src/update_manager.c:499:6:UpdateManager_IsBusy	4	static
+../App/Src/update_manager.c:515:16:UpdateManager_GetState	4	static
+../App/Src/update_manager.c:531:6:UpdateManager_GetStatus	24	static

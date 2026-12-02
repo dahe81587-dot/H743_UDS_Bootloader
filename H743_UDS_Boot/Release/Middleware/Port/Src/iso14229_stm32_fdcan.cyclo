@@ -1,0 +1,8 @@
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:560:16:IsoTp_Recv	6
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:92:13:IsoTp_SendFlowControl.isra	2
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:607:22:IsoTp_Poll	48
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:498:16:IsoTp_Send	8
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:654:6:IsoTpStm32Fdcan_Init	2
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:676:10:IsoTpStm32Fdcan_GetHandle	1
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:693:6:IsoTpStm32Fdcan_TakeActivity	2
+../Middleware/Port/Src/iso14229_stm32_fdcan.c:715:16:IsoTpStm32Fdcan_GetLastError	2

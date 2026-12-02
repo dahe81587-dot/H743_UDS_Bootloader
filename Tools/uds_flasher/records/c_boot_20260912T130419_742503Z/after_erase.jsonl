@@ -1,0 +1,41 @@
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.055711, "kind": "uds", "direction": "tx", "data": "10 02"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.056162, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 10 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.101092, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 50 02 00 32 01 f4 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.101164, "kind": "uds", "direction": "rx", "data": "50 02 00 32 01 f4"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.101235, "kind": "session", "ecu_p2_s": 0.05, "ecu_p2star_s": 5.0, "host_p2_s": 0.2, "host_p2star_s": 5.2}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.102667, "kind": "uds", "direction": "tx", "data": "22 f1 80"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.102723, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 80 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.163778, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 12 62 f1 80 48 37 34", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.163838, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.177694, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 33 2d 55 44 53 2d 42", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.19368, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 4c 2d 30 2e 33 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.193715, "kind": "uds", "direction": "rx", "data": "62 f1 80 48 37 34 33 2d 55 44 53 2d 42 4c 2d 30 2e 33"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.193767, "kind": "stage", "name": "安全解锁前"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.193788, "kind": "uds", "direction": "tx", "data": "27 01"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.193813, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 27 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.224801, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "03 7f 27 37 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.224832, "kind": "uds", "direction": "rx", "data": "7f 27 37"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.22489, "kind": "security_wait", "retry": 1}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.725272, "kind": "uds", "direction": "tx", "data": "3e 00"}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.725354, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 3e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.729338, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 7e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:56Z", "elapsed_s": 0.729359, "kind": "uds", "direction": "rx", "data": "7e 00"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.225289, "kind": "uds", "direction": "tx", "data": "3e 00"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.225366, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 3e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.22833, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 7e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.228365, "kind": "uds", "direction": "rx", "data": "7e 00"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.228395, "kind": "uds", "direction": "tx", "data": "27 01"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.228415, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 27 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.287386, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 67 01 9e 37 7c 1c 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.287416, "kind": "uds", "direction": "rx", "data": "67 01 9e 37 7c 1c"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.287493, "kind": "uds", "direction": "tx", "data": "27 02 dc 9e 4c 8d"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.287517, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "06 27 02 dc 9e 4c 8d 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.350963, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 67 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.350996, "kind": "uds", "direction": "rx", "data": "67 02"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.351034, "kind": "stage", "name": "擦除 APP 与元数据前（破坏旧 APP）"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.351049, "kind": "uds", "direction": "tx", "data": "31 01 ff 00"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.351072, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "04 31 01 ff 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.443739, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "04 71 01 ff 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.443773, "kind": "uds", "direction": "rx", "data": "71 01 ff 00"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.443806, "kind": "stage", "name": "擦除完成；0x34 前"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 1.443823, "kind": "result", "case": "after_erase", "result": {"state": "intentional_stop_after_erase", "app_execution_verified": false}, "expected_nrc": null}

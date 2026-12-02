@@ -1,0 +1,141 @@
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.075626, "kind": "uds", "direction": "tx", "data": "10 02"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.076727, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 10 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.130913, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 50 02 00 32 01 f4 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.130944, "kind": "uds", "direction": "rx", "data": "50 02 00 32 01 f4"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.131014, "kind": "session", "ecu_p2_s": 0.05, "ecu_p2star_s": 5.0, "host_p2_s": 0.2, "host_p2star_s": 5.2}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.132541, "kind": "uds", "direction": "tx", "data": "22 f1 80"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.132582, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 80 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.19196, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 12 62 f1 80 48 37 34", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.192007, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.207991, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 33 2d 55 44 53 2d 42", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.224496, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 4c 2d 30 2e 33 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.22453, "kind": "uds", "direction": "rx", "data": "62 f1 80 48 37 34 33 2d 55 44 53 2d 42 4c 2d 30 2e 33"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.224572, "kind": "stage", "name": "安全解锁前"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.224588, "kind": "uds", "direction": "tx", "data": "27 01"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.224607, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 27 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.254043, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "03 7f 27 37 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.254073, "kind": "uds", "direction": "rx", "data": "7f 27 37"}
+{"utc": "2026-09-12T13:04:57Z", "elapsed_s": 0.254118, "kind": "security_wait", "retry": 1}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 0.754213, "kind": "uds", "direction": "tx", "data": "3e 00"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 0.75429, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 3e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 0.757928, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 7e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 0.757952, "kind": "uds", "direction": "rx", "data": "7e 00"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.254743, "kind": "uds", "direction": "tx", "data": "3e 00"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.254821, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 3e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.258775, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 7e 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.258797, "kind": "uds", "direction": "rx", "data": "7e 00"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.258829, "kind": "uds", "direction": "tx", "data": "27 01"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.258848, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 27 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.317221, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 67 01 9e 37 7c 1c 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.31725, "kind": "uds", "direction": "rx", "data": "67 01 9e 37 7c 1c"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.317333, "kind": "uds", "direction": "tx", "data": "27 02 dc 9e 4c 8d"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.317358, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "06 27 02 dc 9e 4c 8d 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.380713, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 67 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.380746, "kind": "uds", "direction": "rx", "data": "67 02"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.380782, "kind": "stage", "name": "擦除 APP 与元数据前（破坏旧 APP）"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.380798, "kind": "uds", "direction": "tx", "data": "31 01 ff 00"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.380819, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "04 31 01 ff 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.473742, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "04 71 01 ff 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.47377, "kind": "uds", "direction": "rx", "data": "71 01 ff 00"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.473804, "kind": "stage", "name": "擦除完成；0x34 前"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.47382, "kind": "uds", "direction": "tx", "data": "34 00 44 08 02 00 00 00 00 2b 78"}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.473841, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "10 0b 34 00 44 08 02 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.475605, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:58Z", "elapsed_s": 1.477359, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 00 00 00 2b 78 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.536033, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "04 74 20 01 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.536062, "kind": "uds", "direction": "rx", "data": "74 20 01 00"}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.536104, "kind": "download", "address": "0x08020000", "size": 11128, "max_pdu": 256, "payload_per_block": 254}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.536119, "kind": "stage", "name": "发送 0x36 块 1 前；BSC=0x01"}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.536135, "kind": "uds", "direction": "tx", "data": "36 01 00 00 08 24 21 2a 02 08 6d 08 02 08 6f 08 02 08 71 08 02 08 73 08 02 08 75 08 02 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 77 08 02 08 79 08 02 08 00 00 00 00 7b 08 02 08 7d 08 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 81 08 02 08 75 2a 02 08 8d 08 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 00 00 00 00 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a"}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.53616, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "11 00 36 01 00 00 08 24", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.537977, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.539544, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 21 2a 02 08 6d 08 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.541226, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "22 08 6f 08 02 08 71 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.54279, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "23 02 08 73 08 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.544425, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "24 08 02 08 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.546102, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "25 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.547692, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "26 00 00 00 00 00 77 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.549364, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "27 02 08 79 08 02 08 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.551028, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "28 00 00 00 7b 08 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.553015, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.554712, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "29 7d 08 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.556371, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2a 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.557948, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2b 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.559589, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2c 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.561285, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2d 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.562958, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2e 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.564657, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2f 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.566044, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "20 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.567679, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.569282, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.570901, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "22 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.572594, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "23 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.574267, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "24 2a 02 08 81 08 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.575833, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "25 75 2a 02 08 8d 08 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.577398, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "26 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.579067, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "27 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.580737, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "28 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.582771, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.584487, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "29 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.586248, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2a 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.587827, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2b 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.589454, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2c 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.591148, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2d 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.592742, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2e 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.594349, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2f 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.595977, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "20 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.597969, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.59953, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 75 2a 02 08 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.601162, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "22 00 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.60882, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "23 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.610418, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "24 2a 02 08 75 2a 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.612507, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 76 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.612528, "kind": "uds", "direction": "rx", "data": "76 01"}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.612614, "kind": "block", "block": 1, "bsc": 1, "offset": 0, "length": 254}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.612634, "kind": "uds", "direction": "tx", "data": "36 02 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 00 00 00 00 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08 75 2a 02 08"}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.612661, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "11 00 36 02 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.614428, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.615985, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.617796, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "22 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.61909, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "23 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.620531, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "24 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.622194, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "25 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.62392, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "26 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.625694, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "27 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.626916, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "28 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.628079, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.629787, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "29 02 08 75 2a 02 08 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.631406, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2a 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.633145, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2b 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.634731, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2c 00 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.636464, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2d 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.638058, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2e 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.639783, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2f 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.641512, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "20 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.643542, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.645183, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.646836, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "22 2a 02 08 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.64841, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "23 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.650044, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "24 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.651753, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "25 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.653402, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "26 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.654993, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "27 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.656722, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "28 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.658786, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.660399, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "29 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.662035, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2a 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.663839, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2b 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.665536, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2c 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.667194, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2d 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.668825, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2e 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.670385, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "2f 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.672111, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "20 08 75 2a 02 08 75 2a", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.673868, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.675425, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "21 02 08 75 2a 02 08 75", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.677051, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "22 2a 02 08 75 2a 02 08", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.678776, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "23 75 2a 02 08 75 2a 02", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.68052, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "24 08 75 2a 02 08 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.684008, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "02 76 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.684031, "kind": "uds", "direction": "rx", "data": "76 02"}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.684121, "kind": "block", "block": 2, "bsc": 2, "offset": 254, "length": 254}
+{"utc": "2026-09-12T13:04:59Z", "elapsed_s": 1.684142, "kind": "result", "case": "after_block_2", "result": {"state": "intentional_stop_after_block", "blocks": 2, "bytes": 508, "app_execution_verified": false}, "expected_nrc": null}

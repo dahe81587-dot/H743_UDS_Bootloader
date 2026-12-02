@@ -1,0 +1,55 @@
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.002318, "kind": "run", "command": "probe", "config": {"device_type": 4, "device_index": 0, "channel": 0, "timing0": 0, "timing1": 28, "request_id": 2016, "response_id": 2024, "rx_blocksize": 8, "rx_stmin_ms": 1, "isotp_timeout_s": 1.0, "host_p2_s": 0.2, "pending_limit_s": 120.0}, "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]", "source_hashes": {"E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\uds_flasher.py": "32daf53a4633e431ce1e18e2896d17204ba04529cf5cca3e7b22b7f83dab99a3", "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\records\\gui_config\\usbcan2_20261004T095249_151752Z.json": "7396902772fda30ae32bfb8a9d692bab3ac26a900378da6f5cde6df730b90f32", "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\flasher\\__init__.py": "215ba970c2039c74ce0e59f8f4beb26b8505df92db6a3076177ebbd1c8f2f355", "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\flasher\\core.py": "9edc11ab7a7792fd858b387260e785cc9d36123141b744313290726d234e103b", "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\flasher\\gui_workflow.py": "a5809393187354e3bb0816473932e8f205bc997d5cb23120e2044ca46fa4a769", "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\flasher\\zlg.py": "74ec7e2b0f171ebad560231af48bcdacb3b14d4c9c6803bccafbe49cd2bbb7d3"}, "dll_sha256": "b17602c30e856aa2c77c8fa0670da6838bc83b977e9d0cf7d871dbc06fc7c380", "dll": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\vendor\\ControlCANx64\\ControlCAN.dll", "image": null, "step": false, "no_reset": false, "entry_wait": 30.0, "faults": {"stop_after_erase": null, "stop_after_block": null, "wrong_crc": null}}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.048201, "kind": "device", "hardware": "USBCAN II", "serial": "00027BDDEC3", "channels": 2, "firmware": "0x0103"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.048296, "kind": "uds", "direction": "tx", "data": "10 02"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.049167, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 10 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.049236, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "03 7f 10 78 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.049252, "kind": "uds", "direction": "rx", "data": "7f 10 78"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.049277, "kind": "pending", "sid": "0x10"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.050478, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 50 02 00 32 01 f4 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.050497, "kind": "uds", "direction": "rx", "data": "50 02 00 32 01 f4"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.050525, "kind": "session", "ecu_p2_s": 0.05, "ecu_p2star_s": 5.0, "host_p2_s": 0.2, "host_p2star_s": 5.2}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.050545, "kind": "uds", "direction": "tx", "data": "22 f1 80"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.051159, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 80 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.101225, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 12 62 f1 80 48 37 34", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.102274, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.103854, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 33 2d 55 44 53 2d 42", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.105535, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 4c 2d 30 2e 33 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.105553, "kind": "uds", "direction": "rx", "data": "62 f1 80 48 37 34 33 2d 55 44 53 2d 42 4c 2d 30 2e 33"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.105638, "kind": "uds", "direction": "tx", "data": "22 f1 a0"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.106185, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a0 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.153485, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 1b 62 f1 a0 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.15428, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.155424, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.157691, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.157701, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "23 00 00 00 00 00 00 03", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.157707, "kind": "uds", "direction": "rx", "data": "62 f1 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.157745, "kind": "uds", "direction": "tx", "data": "22 f1 a1"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.159084, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a1 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.208199, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 13 62 f1 a1 01 00 01", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.209177, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.210924, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 02 01 46", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.212534, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 9c 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.21255, "kind": "uds", "direction": "rx", "data": "62 f1 a1 01 00 01 00 00 00 00 02 01 46 00 00 00 00 00 9c"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.212595, "kind": "uds", "direction": "tx", "data": "22 f1 a2"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.213159, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a2 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.258829, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 0f 62 f1 a2 01 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.260134, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.261552, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.261588, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.261604, "kind": "uds", "direction": "rx", "data": "62 f1 a2 01 00 00 00 00 00 00 00 00 00 00 00"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.261667, "kind": "uds", "direction": "tx", "data": "22 f1 a3"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.262174, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a3 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.3094, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 1b 62 f1 a3 01 03 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.310267, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.312001, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 02 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.313707, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 c8 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.313727, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "23 00 00 64 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.31374, "kind": "uds", "direction": "rx", "data": "62 f1 a3 01 03 00 00 00 00 00 02 00 00 00 00 00 00 00 c8 00 00 00 64 00 00 00 00"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.313812, "kind": "uds", "direction": "tx", "data": "22 f1 a4"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.315276, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a4 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.360446, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 13 62 f1 a4 01 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.361487, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.363045, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.363122, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.363143, "kind": "uds", "direction": "rx", "data": "62 f1 a4 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"utc": "2026-10-04T09:52:49Z", "elapsed_s": 0.363277, "kind": "result", "state": "probe_complete", "dids": {"0xF1A0": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03", "0xF1A1": "01 00 01 00 00 00 00 02 01 46 00 00 00 00 00 9c", "0xF1A2": "01 00 00 00 00 00 00 00 00 00 00 00", "0xF1A3": "01 03 00 00 00 00 00 02 00 00 00 00 00 00 00 c8 00 00 00 64 00 00 00 00", "0xF1A4": "01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}, "flash_erased": false}

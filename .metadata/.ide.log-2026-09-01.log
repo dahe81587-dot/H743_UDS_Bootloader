@@ -1,0 +1,3 @@
+2026-09-01 10:30:13,273 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
+2026-09-01 14:26:47,319 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
+2026-09-01 14:28:58,685 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out

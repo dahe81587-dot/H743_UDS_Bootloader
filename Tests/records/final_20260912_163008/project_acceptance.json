@@ -1,0 +1,840 @@
+{
+  "Date": "2026-09-12T16:50:07.1560097+08:00",
+  "ProjectRoot": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader",
+  "WholeProjectCompleted": false,
+  "FormalReleaseAllowed": false,
+  "Status": "阻塞",
+  "Summary": [
+    {
+      "Status": "通过",
+      "Count": 9
+    },
+    {
+      "Status": "阻塞",
+      "Count": 39
+    }
+  ],
+  "SoftwareVerification": {
+    "HostStage1To7": "PASS",
+    "IntegratedCycles": 20,
+    "CyclesScope": "真实协议/更新/准入算法的主机模型，不是20次实板刷写",
+    "CubeIdeCleanBuildFourConfigurations": "PASS",
+    "ArmSixConfigurations": "PASS",
+    "SourceHashesChecked": 262,
+    "CandidateArtifactHashesChecked": 26,
+    "LicenseRecordsChecked": 10,
+    "HashFailures": [],
+    "OriginalCommentChecks": [
+      {
+        "File": "H743_UDS_Boot/Core/Src/image_manager.c",
+        "OriginalComments": 17,
+        "Preserved": true,
+        "Missing": []
+      },
+      {
+        "File": "Tests/host/test_stage7_cycle.c",
+        "OriginalComments": 129,
+        "Preserved": true,
+        "Missing": []
+      }
+    ]
+  },
+  "ReadmeAcceptance": [
+    {
+      "Id": "13.1.1",
+      "Requirement": "Boot 工程名、目录名和 MCU 均为 H743，不再保留误导性的 H732 名称。",
+      "Status": "阻塞",
+      "VerifiedScope": "当前两个工程名称与H743器件正确；旧H732目录尚保留",
+      "MissingEvidence": "用户确认旧工程归档或移除，禁止擅自删除",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.1.2",
+      "Requirement": "Boot 和 AppDemo 可由 STM32CubeIDE Clean Build，0 error；warning 必须审查并记录。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.1.3",
+      "Requirement": "`.ioc` 可重新打开和生成，重新生成后手写代码不丢失。",
+      "Status": "阻塞",
+      "VerifiedScope": "Message RAM参数已同步；未用不兼容旧CubeMX生成",
+      "MissingEvidence": "兼容6.15.0工程的CubeMX重新打开、生成及手写区保留验证",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.1.4",
+      "Requirement": "Boot map 显示代码未超过 128 KB。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.1.5",
+      "Requirement": "AppDemo 链接地址为 `0x08020000`，不覆盖元数据区。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.1.6",
+      "Requirement": "工程中不存在 `XcpInit`、`XcpPacketReceived` 或 OpenBLT `com.c/xcp.c` 依赖。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.1.7",
+      "Requirement": "iso14229 的版本、MIT LICENSE、来源和补丁记录完整。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.2.1",
+      "Requirement": "CAN 分析仪测得 Classical CAN 500 kbit/s，不是 416.666 kbit/s。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.2.2",
+      "Requirement": "仅接收目标 11 位 ID；无关标准帧、扩展帧和远程帧不会进入 UDS。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.2.3",
+      "Requirement": "Tester 发送 `0x7E0` 后 ECU 使用 `0x7E8` 响应。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.2.4",
+      "Requirement": "SF、FF、CF、FC 全部有总线记录。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.2.5",
+      "Requirement": "错误 SN、超时、超长报文和缓冲区不足不会导致 HardFault 或内存越界。",
+      "Status": "阻塞",
+      "VerifiedScope": "10000随机帧及边界/超时/缓冲保护回归通过；ASAN/UBSAN未运行",
+      "MissingEvidence": "可用Sanitizer运行库与实际内存检查、实板异常帧",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.3.1",
+      "Requirement": "空白 APP 区：设备稳定留在 Bootloader。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.3.2",
+      "Requirement": "合法 APP：进入窗口结束后成功跳转并持续运行。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.3.3",
+      "Requirement": "MSP 越界、Reset_Handler 越界、CRC 错误任一条件成立：禁止跳转。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.3.4",
+      "Requirement": "连续复位 20 次，合法 APP 均可启动，无偶发 HardFault。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.3.5",
+      "Requirement": "跳转后 APP 的 SysTick、FDCAN 和中断工作正常，证明 Boot 清理完整。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.1",
+      "Requirement": "`0x10` 会话切换、P2/P2*、S3 超时符合设计。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.2",
+      "Requirement": "`0x22` 可读 Boot/APP/镜像状态 DID。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.3",
+      "Requirement": "`0x27` 正确 key 解锁；错误 key 返回 NRC；畸形短报文回归测试通过。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.4",
+      "Requirement": "未进入 Programming 或未解锁时，刷写服务被拒绝。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.5",
+      "Requirement": "`0x31 FF00` 擦除正确区域，Boot 区内容保持不变。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.6",
+      "Requirement": "`0x34` 地址、长度和加法溢出检查通过。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.7",
+      "Requirement": "`0x36` 正确处理块序号；错误/重复/跳号块不会错误推进状态。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.8",
+      "Requirement": "`0x37` 只有在长度和 CRC 都正确时才提交镜像。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.9",
+      "Requirement": "`0x3E` 能维持会话；S3 超时后重新锁定。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.4.10",
+      "Requirement": "`0x11` 肯定响应发送完成后才复位。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.1",
+      "Requirement": "使用一个已知 AppDemo 镜像完成整套 UDS 刷写并运行新版本。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.2",
+      "Requirement": "Tools 计算 CRC 与 MCU 计算结果一致，并通过 `123456789` 测试向量。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.3",
+      "Requirement": "擦除后立即复位：留在 Bootloader。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.4",
+      "Requirement": "第一块、传输中间、最后一块后、CRC前、元数据写入后、首块提交前分别复位：均不启动损坏 APP。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.5",
+      "Requirement": "CRC 错误时返回失败且 APP 保持无效。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.6",
+      "Requirement": "对 Boot 地址和元数据地址发起下载请求被拒绝；测试前后 Boot 区哈希一致。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.5.7",
+      "Requirement": "再次发送正确镜像能够从失败状态恢复并启动。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.6.1",
+      "Requirement": "AppDemo 写入 BootRequest 后系统复位，Boot 识别并消费请求。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.6.2",
+      "Requirement": "请求被消费后再次普通复位，可正常启动合法 APP，不会永久停留 Boot。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.6.3",
+      "Requirement": "如果 APP 通过 UDS 触发升级，抓包证明肯定响应先于复位发生。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.6.4",
+      "Requirement": "正常 Boot、CRC、擦除、写入过程中外部看门狗不会误复位。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "13.6.5",
+      "Requirement": "故意停止喂狗后，外部看门狗能使系统复位，并可读取相应复位状态。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.1",
+      "Requirement": "通过配置宏分别构建 CAN A/FDCAN1 和 CAN B/FDCAN2 版本，UDS 核心代码无条件分叉复制。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.2",
+      "Requirement": "CAN B 使用 PB12/PB13 并在 `BCANH/BCANL` 完成同一基础诊断冒烟测试。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.3",
+      "Requirement": "连续完成至少 20 次完整刷写、复位和 APP 启动，无失败、内存泄漏或状态残留。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.4",
+      "Requirement": "对所有已启用 SID 执行长度 0、1、最小合法长度、最大合法长度和超长请求测试。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.5",
+      "Requirement": "错误 seed/key 尝试、延迟和重新锁定逻辑符合设计。",
+      "Status": "通过",
+      "VerifiedScope": "软件、源码或编译链接；不代表实板通过",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.6",
+      "Requirement": "所有 Flash/HAL/ISO-TP 错误均能映射为可解释的 NRC 和内部失败原因。",
+      "Status": "阻塞",
+      "VerifiedScope": "UpdateResult全部枚举有统一NRC映射；已执行软件故障注入，不宣称全部真实硬件故障已验证",
+      "MissingEvidence": "完整故障出口矩阵以及真实Flash/HAL/总线故障验证；不完整ISO-TP请求不能伪造UDS NRC",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.7",
+      "Requirement": "外部看门狗覆盖主循环、长擦除、长写入和异常卡死场景。",
+      "Status": "阻塞",
+      "VerifiedScope": "已有主机模型或源码证据；不能替代此条真实ECU验收",
+      "MissingEvidence": "未连接已识别H743/ST-LINK目标；尚无对应CAN抓包、真实APP运行、Flash读回、物理复位/掉电或看门狗波形",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.8",
+      "Requirement": "Boot/APP/Tools 使用同一 `Shared` 合同，结构大小和静态断言一致。",
+      "Status": "通过",
+      "VerifiedScope": "Boot/APP共用Shared与编译期布局断言；Tools仅使用CRC合同，不生成元数据、不执行CAN刷写",
+      "MissingEvidence": "",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    },
+    {
+      "Id": "14.9",
+      "Requirement": "README、内存图、UDS 协议、APP 协作接口、第三方许可证和测试报告齐全。",
+      "Status": "阻塞",
+      "VerifiedScope": "既有README、合同、接口和补丁/原始许可证文本保留且状态已同步",
+      "MissingEvidence": "完整实板测试报告及面向发布的第三方来源/许可审查；不作法律认证",
+      "Evidence": [
+        "stage7/20260912_163845_706/acceptance.json",
+        "final_20260912_163008/cubeide_clean_build_final.log",
+        "final_20260912_163008/probe_inventory.log",
+        "final_20260912_163008/crc_binary_comparison.json"
+      ]
+    }
+  ],
+  "BlockingConditions": [
+    "真实CAN A/B及负向总线验收",
+    "真实H743 APP跳转与20次完整刷写/启动",
+    "物理掉电断点与Flash/Boot区读回对照",
+    "STM706/WDI/NRST及长Flash操作波形",
+    "兼容CubeMX重新生成并验证手写区",
+    "ASAN/UBSAN实际运行及发布来源/许可审查",
+    "用户确认旧H732副本处置"
+  ],
+  "UserConstraints": {
+    "GitOperationsPerformed": false,
+    "NewFunctionExplanationDocumentsCreated": false,
+    "ExistingCodeCommentsPreserved": true,
+    "HardwareDownloadedOrErased": false
+  },
+  "EvidenceHashes": [
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\crc_binary_comparison.json",
+      "Bytes": 1279,
+      "Sha256": "EEA89C6D6FAC27A806A473429AA5F1FC75CC5B7D784806D11C08ECA41784D1F6"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\crc32_verification.dll",
+      "Bytes": 47870,
+      "Sha256": "87F94B591189765DF8233863565A85AFDFDDBF700D514A13E31029C3C859F423"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_clean_build_final.log",
+      "Bytes": 144042,
+      "Sha256": "B6333AD4135766909A6D9018AAEE3618F5C9297F2C692239BAB6D9FF79593E84"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_clean_build.log",
+      "Bytes": 143439,
+      "Sha256": "DDD5498A00FD702F42D878163375E00DFF33F2249926B5CDD48FCEDE6882A851"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\probe_inventory.log",
+      "Bytes": 276,
+      "Sha256": "F4DE1A4E8F4DE63B01CBE1BC5F5B2AA4700C42BB5535F12C99509CEC3C88F636"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\python_crc_vectors.log",
+      "Bytes": 62,
+      "Sha256": "693917151052CAC9A2C695B3A19DF7132BC3BFAF923B6FD01FE60FDBC812CA15"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\regression_after_sanitizer.log",
+      "Bytes": 234,
+      "Sha256": "70178F86FF5279921310B674DB7662EB2153AFAE9D411F3F76B9C8BAF4248879"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\sanitizer_attempt.log",
+      "Bytes": 610,
+      "Sha256": "8DFC0B2FF9A7740559B96819F0CD2D0DC620E64BF93114A5A39D08EF6DE42E98"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\sanitizer_result.json",
+      "Bytes": 164,
+      "Sha256": "91E6E27E2DFA87D7FB875DAC0A48AF889227E0C8C9815F5584441D34E72C12AD"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\stage7_candidate_acceptance.json",
+      "Bytes": 59581,
+      "Sha256": "1021803EA9A95A04355B1005D41F5BAA919D58612672ABA876DC8C454110528D"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\xcp_dependency_scan.log",
+      "Bytes": 108,
+      "Sha256": "F8B56F76CAB63E9D560183AC6058B8BBC7B6D05A39D733B97CA71FA0E280A466"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Debug\\deployment_symbols.log",
+      "Bytes": 102,
+      "Sha256": "380818EA67E07E877A7A610B5B99389C100F2A166B3C241E3E33D9D7A05C266F"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Debug\\H743_UDS_AppDemo.bin",
+      "Bytes": 19536,
+      "Sha256": "5EAA9238D699F72786ACF4366201CE8AFDCBDCF50F4B370316E9EE54406CABC1"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Debug\\H743_UDS_AppDemo.elf",
+      "Bytes": 1828472,
+      "Sha256": "7DB57A58AA7BE02B9C6A5ECE7C6C99B34F81FB15D1460579FAD3E68F8DFB29E0"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Debug\\H743_UDS_AppDemo.map",
+      "Bytes": 494974,
+      "Sha256": "E45FE53A412B3340B5BA5792F339A6575FD230FC0BE69FB76DD8182C2CC3D44F"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Debug\\size.log",
+      "Bytes": 239,
+      "Sha256": "2CC6E8D651993C87B4C838F469406667EE7DA4C37D2F389B5A99D8DCFE00F852"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Release\\deployment_symbols.log",
+      "Bytes": 102,
+      "Sha256": "8F1108A607E0F53A1FB1253754EE42CAD1D2DE9C3B8C53AF0D0E1A0403CF34B5"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Release\\H743_UDS_AppDemo.bin",
+      "Bytes": 11128,
+      "Sha256": "8FF2CADC3E37AF7CB724A1C2808255C11F35143871E9DB11D10E162138460B37"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Release\\H743_UDS_AppDemo.elf",
+      "Bytes": 30616,
+      "Sha256": "CAA2061C3EAF955E204286976B4A0C56CE2F01673A2CBDC5C6D01FF3AAA07360"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Release\\H743_UDS_AppDemo.map",
+      "Bytes": 176554,
+      "Sha256": "7B1B6F938561E15CC0F08CF27DD09431DB200E00225098BF915844DE16C79A71"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Release\\size.log",
+      "Bytes": 241,
+      "Sha256": "0B921837280856A85920383298465B1D9DC9167DD17C86F0F13C22EF6629B681"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Debug\\deployment_symbols.log",
+      "Bytes": 102,
+      "Sha256": "E28A9F735E24B9B4957D74234ECE786DE1C0921FCEBFC0C170B8C55CD4C5B7AB"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Debug\\H743_UDS_Boot.bin",
+      "Bytes": 52096,
+      "Sha256": "43031C4276F124005A9CF3061704AFF5BE5FFBE76EEACFE6B7BD83AC2E9FFDCB"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Debug\\H743_UDS_Boot.elf",
+      "Bytes": 2055680,
+      "Sha256": "56023015768548436AD4000B64B9773753B3D5328CAF446C7165417B4F24EC15"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Debug\\H743_UDS_Boot.map",
+      "Bytes": 682032,
+      "Sha256": "85283F6273F0A667F5CA7CCEA7EA30271BD588ECB0A48C693E25A5FD64F64F71"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Debug\\size.log",
+      "Bytes": 233,
+      "Sha256": "AFB7EF0D5FDF01AA3577E3692C2450FF52A74F98A8385A4DC082A68FEFDA7353"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Release\\deployment_symbols.log",
+      "Bytes": 102,
+      "Sha256": "17778DE9D136DBB595FBDF5B485F7513FAA81D844FDF236BF7079911E35D3B00"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Release\\H743_UDS_Boot.bin",
+      "Bytes": 29704,
+      "Sha256": "9C952875D84F94C43145A959044EEB7BA3B83518184B09E126C710CBB449353D"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Release\\H743_UDS_Boot.elf",
+      "Bytes": 67556,
+      "Sha256": "3B94EEABAFD0613DA1DDA26C8AD298B41B016A01957D9F7B364911338EF0A590"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Release\\H743_UDS_Boot.map",
+      "Bytes": 268631,
+      "Sha256": "6F306A9D86718EB1FF0159159D84CB9699DAC446874D9D4BFB55BEC1C5774782"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_Boot\\Release\\size.log",
+      "Bytes": 235,
+      "Sha256": "F4687B88116DA6F39E9C6F6D94A65BF698004AEB79741F5BA6D547AE62EEAF3D"
+    }
+  ]
+}

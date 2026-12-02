@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-04T13:06:47.509915+00:00",
+  "device": {
+    "hardware": "USBCAN II",
+    "serial": "00027BDDEC3",
+    "channels": 2,
+    "firmware": "0x0103"
+  },
+  "request_id": "0x7E0",
+  "request": "03 22 f1 80 00 00 00 00",
+  "response_id": "0x7e8",
+  "response": "03 7f 22 11 00 00 00 00"
+}

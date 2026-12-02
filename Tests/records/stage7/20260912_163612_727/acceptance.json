@@ -1,0 +1,14 @@
+{
+  "Stage": 7,
+  "RunId": "20260912_163612_727",
+  "Status": "失败",
+  "FormalReleaseAllowed": false,
+  "Error": "test_stage7_cycle failed: 3",
+  "CompletedChecks": [
+    {
+      "Id": "regression_stage1_to6",
+      "Status": "通过",
+      "Kind": "host-model"
+    }
+  ]
+}

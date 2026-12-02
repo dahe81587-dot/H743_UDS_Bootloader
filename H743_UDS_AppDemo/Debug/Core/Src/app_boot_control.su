@@ -1,0 +1,6 @@
+../Drivers/CMSIS/Include/core_cm7.h:2156:34:__NVIC_SystemReset	4	static,ignoring_inline_asm
+../Core/Src/app_boot_control.c:31:10:AppBoot_Begin	16	static
+../Core/Src/app_boot_control.c:71:6:AppBoot_ConfirmResponse	16	static
+../Core/Src/app_boot_control.c:86:6:AppBoot_Cancel	8	static
+../Core/Src/app_boot_control.c:108:6:AppBoot_Task	16	static,ignoring_inline_asm
+../Core/Src/app_boot_control.c:160:6:AppBoot_RequestBootloader	16	static

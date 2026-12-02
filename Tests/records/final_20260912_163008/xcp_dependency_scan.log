@@ -1,0 +1,1 @@
+PASS: active Boot sources/build configuration contain no XcpInit/XcpPacketReceived/com.c/xcp.c dependency.

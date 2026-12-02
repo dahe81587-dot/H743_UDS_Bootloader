@@ -1,0 +1,13 @@
+Building APP Debug from 30 C sources ...
+   text	   data	    bss	    dec	    hex	filename
+  19520	     16	   1848	  21384	   5388	E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_AppDemo\Build\Stage7\Debug\H743_UDS_AppDemo.elf
+Building APP Release from 30 C sources ...
+   text	   data	    bss	    dec	    hex	filename
+  11112	     16	   1848	  12976	   32b0	E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_AppDemo\Build\Stage7\Release\H743_UDS_AppDemo.elf
+
+Channel Mode    Status CSourceCount BinBytes Warnings
+------- ----    ------ ------------ -------- --------
+APP     Debug   PASS             30    19536        0
+APP     Release PASS             30    11128        0
+
+Stage7App ARM build matrix: ALL PASS

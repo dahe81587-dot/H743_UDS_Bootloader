@@ -1,0 +1,6 @@
+
+08020000 R g_pfnVectors
+08020a64 W Reset_Handler
+24000000 B g_boot_request
+24080000 B _estack
+

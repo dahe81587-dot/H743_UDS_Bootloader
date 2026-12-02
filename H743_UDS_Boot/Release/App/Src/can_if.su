@@ -1,0 +1,11 @@
+../App/Src/can_if.c:33:6:CanIf_ArmResetResponse	0	static
+../App/Src/can_if.c:49:6:CanIf_ResetResponseComplete	8	static
+../App/Src/can_if.c:98:6:CanIf_Init	64	static
+../App/Src/can_if.c:161:6:CanIf_Receive	12	static
+../App/Src/can_if.c:184:6:CanIf_Transmit	72	static
+../App/Src/can_if.c:239:6:CanIf_GetStats	12	static
+../App/Src/can_if.c:255:6:CanIf_IsOperational	0	static
+../App/Src/can_if.c:274:6:HAL_FDCAN_RxFifo0Callback	80	static
+../App/Src/can_if.c:320:6:HAL_FDCAN_TxBufferCompleteCallback	0	static
+../App/Src/can_if.c:338:6:HAL_FDCAN_ErrorCallback	8	static
+../App/Src/can_if.c:358:6:HAL_FDCAN_ErrorStatusCallback	8	static

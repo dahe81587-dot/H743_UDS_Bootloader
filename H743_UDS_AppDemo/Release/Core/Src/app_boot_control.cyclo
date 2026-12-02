@@ -1,0 +1,4 @@
+../Core/Src/app_boot_control.c:30:10:AppBoot_Begin	5
+../Core/Src/app_boot_control.c:56:6:AppBoot_ConfirmResponse	4
+../Core/Src/app_boot_control.c:125:6:AppBoot_RequestBootloader	1
+../Core/Src/app_boot_control.c:76:6:AppBoot_Task	13

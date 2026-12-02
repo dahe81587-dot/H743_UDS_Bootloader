@@ -1,0 +1,14 @@
+../App/Src/can_if.c:32:6:CanIf_ArmErasePendingResponse	1
+../App/Src/can_if.c:44:6:CanIf_ErasePendingResponseComplete	5
+../App/Src/can_if.c:60:6:CanIf_ArmResetResponse	1
+../App/Src/can_if.c:76:6:CanIf_ResetResponseComplete	5
+../App/Src/can_if.c:96:13:CanIf_PushFromIsr	2
+../App/Src/can_if.c:125:6:CanIf_Init	5
+../App/Src/can_if.c:190:6:CanIf_Receive	3
+../App/Src/can_if.c:213:6:CanIf_Transmit	16
+../App/Src/can_if.c:275:6:CanIf_GetStats	2
+../App/Src/can_if.c:291:6:CanIf_IsOperational	1
+../App/Src/can_if.c:310:6:HAL_FDCAN_RxFifo0Callback	9
+../App/Src/can_if.c:356:6:HAL_FDCAN_TxBufferCompleteCallback	1
+../App/Src/can_if.c:374:6:HAL_FDCAN_ErrorCallback	2
+../App/Src/can_if.c:394:6:HAL_FDCAN_ErrorStatusCallback	3

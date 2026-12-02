@@ -1,0 +1,13 @@
+{
+  "Status": "FAIL",
+  "Sanitize": false,
+  "FailedAt": "2026-10-04T15:46:14.4296636+08:00",
+  "Error": "isotp compile failed: 1",
+  "PassedCases": [
+    {
+      "Name": "legacy_stage1_to5",
+      "Status": "PASS",
+      "Sanitize": false
+    }
+  ]
+}

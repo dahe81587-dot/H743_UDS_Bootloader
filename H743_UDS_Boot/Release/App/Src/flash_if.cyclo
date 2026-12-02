@@ -1,0 +1,9 @@
+../App/Src/flash_if.c:62:26:FlashIf_ErasePhysicalSector	3
+../App/Src/flash_if.c:270:6:FlashIf_SynchronizeRead.part.0	5
+../App/Src/flash_if.c:115:26:FlashIf_ProgramRestricted	8
+../App/Src/flash_if.c:185:19:FlashIf_EraseAppSector	3
+../App/Src/flash_if.c:212:19:FlashIf_EraseMetadataSector	1
+../App/Src/flash_if.c:227:19:FlashIf_ProgramAppFlashWord	1
+../App/Src/flash_if.c:247:19:FlashIf_ProgramMetadataFlashWord	1
+../App/Src/flash_if.c:270:6:FlashIf_SynchronizeRead	2
+../App/Src/flash_if.c:312:10:FlashIf_GetLastHalError	1

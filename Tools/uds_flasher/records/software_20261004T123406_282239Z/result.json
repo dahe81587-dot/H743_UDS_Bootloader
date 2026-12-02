@@ -1,0 +1,31 @@
+{
+  "kind": "pc-software-and-python-ecu-model",
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "tests_run": 44,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "real_c_boot_executed_in_this_suite": false,
+  "hardware_validated": false,
+  "actual_app_execution_verified": false,
+  "sources": {
+    "flasher\\__init__.py": "215ba970c2039c74ce0e59f8f4beb26b8505df92db6a3076177ebbd1c8f2f355",
+    "flasher\\core.py": "9edc11ab7a7792fd858b387260e785cc9d36123141b744313290726d234e103b",
+    "flasher\\gui_workflow.py": "bc3763bf45d0815c8cef31f0ab91ade31486669f38b3e6cbffd38d9f4a3cdb99",
+    "flasher\\zlg.py": "74ec7e2b0f171ebad560231af48bcdacb3b14d4c9c6803bccafbe49cd2bbb7d3",
+    "tests\\__init__.py": "dc3d945750386fa8d75a00307cfdfd71db6e7f50405eaddd0f6c1a74bdbcb9a0",
+    "tests\\simulated_ecu.py": "3a1208e9172244fabaa3e2e8bdc28edfa9273bff5a614c4c9f800d039b87ea74",
+    "tests\\test_flasher.py": "c2ac1d8c6b80d4d68174f6bcb9ec0ca1047a09f5618dc0d7bc27c448c460a96f",
+    "uds_flasher.py": "40b202131dfd73dc4827204c5808383564bf7f6326e29a50b9b1c8936bb82a5c",
+    "uds_flasher_gui.py": "5c374b896b3104063ac02b602ef619e72b141deea6351afde75f10e5435b44fd",
+    "start_gui.cmd": "840c137739183583254712cd348ad9d5b7a82f19cbf747efe3d82c12ed71297d",
+    "config\\usbcan2.json": "1afabeda48305928452ba462ffb6722ff6a4b364144765fc2fa4fa7abfcc1ac9",
+    "analyze_log.py": "8586ba73694688d97bdeb9617f9e4f026ff06ac2885f966128f19fa4da8158a5",
+    "verify.ps1": "a6ec7d10f0374d668497e6afc7a0edcfd588bd257f33d82a93ac4ee8b99f377a",
+    "build_release.ps1": "38bf4e178f913a252577117da4b9978f5ba7e35b4b4e59895e0af56ffe836532",
+    "verify_release.ps1": "580e40ff83a4c24a6810c68f3a95fc42f6f5593b73c026087ddb33071bc87033",
+    "PORTABLE_README.md": "cfe04eb0ee74e4513cf8c84b6a4c65085c7dd5407fe4b54da3443d8c2e8143b7",
+    "run_tests.py": "4a7b946b3ea69104f897eea6278431329593d410d3960b8935608821ae5d1411"
+  }
+}

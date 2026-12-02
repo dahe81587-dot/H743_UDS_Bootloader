@@ -1,0 +1,6 @@
+ISO-TP host tests: PASS
+iso14229 boundary tests: PASS
+CRC32 and update-manager host tests: PASS
+Stage4 APP coordination tests: PASS
+Stage4 reset and Stage5 UDS diagnostics/security tests: PASS
+Stage5 watchdog policy tests: PASS

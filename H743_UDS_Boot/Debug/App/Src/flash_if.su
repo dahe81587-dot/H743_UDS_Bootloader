@@ -1,0 +1,9 @@
+../App/Src/flash_if.c:33:13:FlashIf_IsRangeInside	24	static
+../App/Src/flash_if.c:62:26:FlashIf_ErasePhysicalSector	48	static
+../App/Src/flash_if.c:115:26:FlashIf_ProgramRestricted	104	static
+../App/Src/flash_if.c:185:19:FlashIf_EraseAppSector	16	static
+../App/Src/flash_if.c:212:19:FlashIf_EraseMetadataSector	8	static
+../App/Src/flash_if.c:227:19:FlashIf_ProgramAppFlashWord	16	static
+../App/Src/flash_if.c:247:19:FlashIf_ProgramMetadataFlashWord	16	static
+../App/Src/flash_if.c:270:6:FlashIf_SynchronizeRead	48	static,ignoring_inline_asm
+../App/Src/flash_if.c:312:10:FlashIf_GetLastHalError	4	static

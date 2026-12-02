@@ -1,0 +1,21 @@
+Building CAN_A Debug from 42 C sources ...
+   text	   data	    bss	    dec	    hex	filename
+  52036	    108	   3876	  56020	   dad4	E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_Boot\Build\Stage6\CAN_A\Debug\H743_UDS_Boot.elf
+Building CAN_A Release from 42 C sources ...
+   text	   data	    bss	    dec	    hex	filename
+  29640	    108	   3876	  33624	   8358	E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_Boot\Build\Stage6\CAN_A\Release\H743_UDS_Boot.elf
+Building CAN_B Debug from 42 C sources ...
+   text	   data	    bss	    dec	    hex	filename
+  52036	    108	   3876	  56020	   dad4	E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_Boot\Build\Stage6\CAN_B\Debug\H743_UDS_Boot.elf
+Building CAN_B Release from 42 C sources ...
+   text	   data	    bss	    dec	    hex	filename
+  29640	    108	   3876	  33624	   8358	E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_Boot\Build\Stage6\CAN_B\Release\H743_UDS_Boot.elf
+
+Channel Mode    Status CSourceCount BinBytes Warnings
+------- ----    ------ ------------ -------- --------
+CAN_A   Debug   PASS             42    52152        0
+CAN_A   Release PASS             42    29756        0
+CAN_B   Debug   PASS             42    52152        0
+CAN_B   Release PASS             42    29756        0
+
+Stage6 ARM build matrix: ALL PASS

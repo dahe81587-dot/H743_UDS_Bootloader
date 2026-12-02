@@ -1,0 +1,14 @@
+ISO-TP host tests: PASS
+iso14229 boundary tests: PASS
+CRC32 and update-manager host tests: PASS
+Stage4 APP coordination tests: PASS
+Stage4 reset and Stage5 UDS diagnostics/security tests: PASS
+Stage5 watchdog policy tests: PASS
+ISO-TP host tests: PASS
+Stage6 ISO-TP robustness: PASS (10000 deterministic random frames)
+Stage6 update robustness: PASS (71 RAM-loss cuts, 15 erase failures, 20 updates)
+Stage6 real ImageManager: PASS (64 commit cuts, pending CRC, boot admission, corruption)
+Stage6 real UDS/runtime: PASS (77 length cases, BSC repeat/skip/wrap, S3)
+Stage6 real CanIf/channel 1: PASS
+Stage6 real CanIf/channel 2: PASS
+Stage6 host regression: ALL PASS

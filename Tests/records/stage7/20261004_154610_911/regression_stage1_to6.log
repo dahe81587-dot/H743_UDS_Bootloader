@@ -1,0 +1,14 @@
+ISO-TP host tests: PASS
+iso14229 boundary tests: PASS
+CRC32 and update-manager host tests: PASS
+Stage4 APP coordination tests: PASS
+APP diagnostic host cases: PASS
+Stage4 reset and Stage5 UDS diagnostics/security tests: PASS
+Stage5 watchdog policy tests: PASS
+C:/ClionToolchains/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/8.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\host\build\stage6\isotp.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+Exception: E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\host\run_stage6.ps1:38
+Line |
+  38 |  … EXITCODE -ne 0) { throw "$Name compile failed: $LASTEXITCODE" } # 禁止使 …
+     |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | isotp compile failed: 1

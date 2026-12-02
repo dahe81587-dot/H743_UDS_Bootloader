@@ -1,0 +1,44 @@
+test_cli_no_dll_and_invalid_config_never_opens (tests.test_flasher.AdapterAndCliTests.test_cli_no_dll_and_invalid_config_never_opens) ... ok
+test_init_failure_cleans_up (tests.test_flasher.AdapterAndCliTests.test_init_failure_cleans_up) ... ok
+test_open_close_order (tests.test_flasher.AdapterAndCliTests.test_open_close_order) ... ok
+test_receive_driver_error (tests.test_flasher.AdapterAndCliTests.test_receive_driver_error) ... ok
+test_transmit_object_and_return_code (tests.test_flasher.AdapterAndCliTests.test_transmit_object_and_return_code) ... ok
+test_abi (tests.test_flasher.ContractTests.test_abi) ... ok
+test_app_handoff_requires_boot_identity_before_claim (tests.test_flasher.ContractTests.test_app_handoff_requires_boot_identity_before_claim) ... ok
+test_app_without_boot_identity_is_retried (tests.test_flasher.ContractTests.test_app_without_boot_identity_is_retried) ... ok
+test_bad_size_and_format (tests.test_flasher.ContractTests.test_bad_size_and_format) ... ok
+test_contract_matches_c (tests.test_flasher.ContractTests.test_contract_matches_c) ... ok
+test_entry_budget_caps_single_pending_request (tests.test_flasher.ContractTests.test_entry_budget_caps_single_pending_request) ... ok
+test_image_preflight_and_exact_crc (tests.test_flasher.ContractTests.test_image_preflight_and_exact_crc) ... ok
+test_invalid_vectors (tests.test_flasher.ContractTests.test_invalid_vectors) ... ok
+test_key_known_vector (tests.test_flasher.ContractTests.test_key_known_vector) ... ok
+test_log_preserves_existing_evidence (tests.test_flasher.ContractTests.test_log_preserves_existing_evidence) ... ok
+test_pe_bits (tests.test_flasher.ContractTests.test_pe_bits) ... ok
+test_wrong_boot_identity_stops_before_flash (tests.test_flasher.ContractTests.test_wrong_boot_identity_stops_before_flash) ... ok
+test_actual_app_bin_offline (tests.test_flasher.FullFlowTests.test_actual_app_bin_offline) ... ok
+test_bsc_wrap_and_final_partial_block (tests.test_flasher.FullFlowTests.test_bsc_wrap_and_final_partial_block) ... ok
+test_complete_flow_20_cycles (tests.test_flasher.FullFlowTests.test_complete_flow_20_cycles) ... ok
+test_invalid_stop_block_cannot_commit (tests.test_flasher.FullFlowTests.test_invalid_stop_block_cannot_commit) ... ok
+test_no_reset (tests.test_flasher.FullFlowTests.test_no_reset) ... ok
+test_stop_after_block (tests.test_flasher.FullFlowTests.test_stop_after_block) ... ok
+test_stop_after_erase (tests.test_flasher.FullFlowTests.test_stop_after_erase) ... ok
+test_wrong_crc_rejected (tests.test_flasher.FullFlowTests.test_wrong_crc_rejected) ... ok
+test_bad_cf_sn (tests.test_flasher.IsoTpTests.test_bad_cf_sn) ... ok
+test_fc_overflow_wait_and_reserved (tests.test_flasher.IsoTpTests.test_fc_overflow_wait_and_reserved) ... ok
+test_malformed_frames (tests.test_flasher.IsoTpTests.test_malformed_frames) ... ok
+test_receive_ff_cf_bs (tests.test_flasher.IsoTpTests.test_receive_ff_cf_bs) ... ok
+test_sf_send_receive_filter (tests.test_flasher.IsoTpTests.test_sf_send_receive_filter) ... ok
+test_stmin (tests.test_flasher.IsoTpTests.test_stmin) ... ok
+test_timeout (tests.test_flasher.IsoTpTests.test_timeout) ... ok
+test_tx_bs_and_sn_wrap (tests.test_flasher.IsoTpTests.test_tx_bs_and_sn_wrap) ... ok
+test_identity_rejects_other_target (tests.test_flasher.UdsTests.test_identity_rejects_other_target) ... ok
+test_mismatched_response (tests.test_flasher.UdsTests.test_mismatched_response) ... ok
+test_no_retry_on_write_timeout_or_nrc (tests.test_flasher.UdsTests.test_no_retry_on_write_timeout_or_nrc) ... ok
+test_pending_consumed_without_resend (tests.test_flasher.UdsTests.test_pending_consumed_without_resend) ... ok
+test_security_delay_only_seed_retries (tests.test_flasher.UdsTests.test_security_delay_only_seed_retries) ... ok
+test_security_key_failure_stops (tests.test_flasher.UdsTests.test_security_key_failure_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.796s
+
+OK

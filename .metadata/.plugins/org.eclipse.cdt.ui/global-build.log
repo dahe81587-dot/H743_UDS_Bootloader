@@ -1,0 +1,37 @@
+16:22:25 **** Incremental Build of configuration Debug for project H743_UDS_Boot ****
+make -j24 all 
+arm-none-eabi-size  H743_UDS_Boot.elf 
+   text	   data	    bss	    dec	    hex	filename
+  52364	    108	   3884	  56356	   dc24	H743_UDS_Boot.elf
+Finished building: default.size.stdout
+ 
+16:22:39 **** Incremental Build of configuration Debug for project H743_UDS_Boot ****
+make -j24 all 
+arm-none-eabi-size  H743_UDS_Boot.elf 
+   text	   data	    bss	    dec	    hex	filename
+  52364	    108	   3884	  56356	   dc24	H743_UDS_Boot.elf
+Finished building: default.size.stdout
+ 
+11:02:48 **** Incremental Build of configuration Debug for project H743_UDS_AppDemo ****
+make -j24 all 
+arm-none-eabi-gcc "../Core/Src/app_boot_control.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx -c -I../Core/Inc -I../../Shared/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/app_boot_control.d" -MT"Core/Src/app_boot_control.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/app_boot_control.o"
+arm-none-eabi-gcc "../Core/Src/app_diag_entry.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx -c -I../Core/Inc -I../../Shared/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/app_diag_entry.d" -MT"Core/Src/app_diag_entry.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/app_diag_entry.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H743xx -c -I../Core/Inc -I../../Shared/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "H743_UDS_AppDemo.elf" @"objects.list"   -mcpu=cortex-m7 -T"E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\H743_UDS_AppDemo\STM32H743IITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="H743_UDS_AppDemo.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: H743_UDS_AppDemo.elf
+ 
+arm-none-eabi-size  H743_UDS_AppDemo.elf 
+arm-none-eabi-objdump -h -S H743_UDS_AppDemo.elf  > "H743_UDS_AppDemo.list"
+   text	   data	    bss	    dec	    hex	filename
+  22996	     16	   1864	  24876	   612c	H743_UDS_AppDemo.elf
+Finished building: default.size.stdout
+ 
+Finished building: H743_UDS_AppDemo.list
+ 
+11:08:35 **** Incremental Build of configuration Debug for project H743_UDS_AppDemo ****
+make -j24 all 
+arm-none-eabi-size  H743_UDS_AppDemo.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22996	     16	   1864	  24876	   612c	H743_UDS_AppDemo.elf
+Finished building: default.size.stdout
+ 

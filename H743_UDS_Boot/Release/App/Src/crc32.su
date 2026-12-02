@@ -1,0 +1,3 @@
+../App/Src/crc32.c:21:10:Crc32_Update	12	static
+../App/Src/crc32.c:62:10:Crc32_Finalize	0	static
+../App/Src/crc32.c:80:10:Crc32_Calculate	8	static

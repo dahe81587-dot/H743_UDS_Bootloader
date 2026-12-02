@@ -1,0 +1,14 @@
+{
+  "device_type": 4,
+  "device_index": 0,
+  "channel": 1,
+  "timing0": 0,
+  "timing1": 28,
+  "request_id": 2016,
+  "response_id": 2024,
+  "rx_blocksize": 8,
+  "rx_stmin_ms": 1,
+  "isotp_timeout_s": 1.0,
+  "host_p2_s": 0.2,
+  "pending_limit_s": 120.0
+}

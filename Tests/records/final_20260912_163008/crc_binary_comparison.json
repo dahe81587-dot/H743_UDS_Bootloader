@@ -1,0 +1,41 @@
+{
+  "Scope": "host compiled production CRC versus offline tool; not MCU execution",
+  "Results": [
+    {
+      "Path": "H743_UDS_AppDemo\\Build\\Stage7\\Debug\\H743_UDS_AppDemo.bin",
+      "Bytes": 19536,
+      "Crc32C": "0E0B19D6",
+      "Crc32Tool": "0E0B19D6",
+      "InitialMsp": "24080000",
+      "ResetHandler": "08024AF9",
+      "Status": "PASS"
+    },
+    {
+      "Path": "H743_UDS_AppDemo\\Build\\Stage7\\Release\\H743_UDS_AppDemo.bin",
+      "Bytes": 11128,
+      "Crc32C": "449D95C7",
+      "Crc32Tool": "449D95C7",
+      "InitialMsp": "24080000",
+      "ResetHandler": "08022A21",
+      "Status": "PASS"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Debug\\H743_UDS_AppDemo.bin",
+      "Bytes": 19536,
+      "Crc32C": "74ECA80C",
+      "Crc32Tool": "74ECA80C",
+      "InitialMsp": "24080000",
+      "ResetHandler": "08020F91",
+      "Status": "PASS"
+    },
+    {
+      "Path": "Tests\\records\\final_20260912_163008\\cubeide_artifacts\\H743_UDS_AppDemo\\Release\\H743_UDS_AppDemo.bin",
+      "Bytes": 11128,
+      "Crc32C": "D6264D50",
+      "Crc32Tool": "D6264D50",
+      "InitialMsp": "24080000",
+      "ResetHandler": "08020A65",
+      "Status": "PASS"
+    }
+  ]
+}

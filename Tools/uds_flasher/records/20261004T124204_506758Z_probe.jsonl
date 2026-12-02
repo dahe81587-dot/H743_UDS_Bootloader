@@ -1,0 +1,55 @@
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.003543, "kind": "run", "command": "probe", "config": {"device_type": 4, "device_index": 0, "channel": 0, "timing0": 0, "timing1": 28, "request_id": 2016, "response_id": 2024, "rx_blocksize": 8, "rx_stmin_ms": 1, "isotp_timeout_s": 1.0, "host_p2_s": 0.2, "pending_limit_s": 120.0}, "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]", "source_hashes": {"E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\dist\\H743Flasher_win-x64_20261004T203419\\cli\\H743FlasherCLI.exe": "84facbde076b627d6d26874ae2566a24316a02d637994869981cc91c48792b1e", "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\dist\\H743Flasher_win-x64_20261004T203419\\config\\usbcan2.json": "1afabeda48305928452ba462ffb6722ff6a4b364144765fc2fa4fa7abfcc1ac9"}, "dll_sha256": "b17602c30e856aa2c77c8fa0670da6838bc83b977e9d0cf7d871dbc06fc7c380", "dll": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\Tools\\uds_flasher\\dist\\H743Flasher_win-x64_20261004T203419\\vendor\\ControlCANx64\\ControlCAN.dll", "image": null, "step": false, "no_reset": false, "entry_wait": 30.0, "faults": {"stop_after_erase": null, "stop_after_block": null, "wrong_crc": null}}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.05306, "kind": "device", "hardware": "USBCAN II", "serial": "00027BDDEC3", "channels": 2, "firmware": "0x0103"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.053159, "kind": "uds", "direction": "tx", "data": "10 02"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.053808, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "02 10 02 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055032, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "03 7f 10 78 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055046, "kind": "uds", "direction": "rx", "data": "7f 10 78"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055077, "kind": "pending", "sid": "0x10"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055096, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "06 50 02 00 32 01 f4 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055104, "kind": "uds", "direction": "rx", "data": "50 02 00 32 01 f4"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055122, "kind": "session", "ecu_p2_s": 0.05, "ecu_p2star_s": 5.0, "host_p2_s": 0.2, "host_p2star_s": 5.2}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055146, "kind": "uds", "direction": "tx", "data": "22 f1 80"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.055914, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 80 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.106785, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 12 62 f1 80 48 37 34", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.107949, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.107977, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 33 2d 55 44 53 2d 42", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.109046, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 4c 2d 30 2e 33 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.109056, "kind": "uds", "direction": "rx", "data": "62 f1 80 48 37 34 33 2d 55 44 53 2d 42 4c 2d 30 2e 33"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.109101, "kind": "uds", "direction": "tx", "data": "22 f1 a0"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.10995, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a0 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.158388, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 1b 62 f1 a0 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.159063, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.160353, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.161823, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.163597, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "23 00 00 00 00 00 00 05", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.163619, "kind": "uds", "direction": "rx", "data": "62 f1 a0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.163705, "kind": "uds", "direction": "tx", "data": "22 f1 a1"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.164878, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a1 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.213739, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 13 62 f1 a1 01 00 01", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.215167, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.217021, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 02 01 46", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.21704, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 9d 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.217048, "kind": "uds", "direction": "rx", "data": "62 f1 a1 01 00 01 00 00 00 00 02 01 46 00 00 00 00 00 9d"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.217086, "kind": "uds", "direction": "tx", "data": "22 f1 a2"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.218112, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a2 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.264605, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 0f 62 f1 a2 01 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.266074, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.267711, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.26773, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.267738, "kind": "uds", "direction": "rx", "data": "62 f1 a2 01 00 00 00 00 00 00 00 00 00 00 00"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.267774, "kind": "uds", "direction": "tx", "data": "22 f1 a3"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.269081, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a3 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.314496, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 1b 62 f1 a3 01 03 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.315871, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.316949, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 02 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.316962, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 c8 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.318582, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "23 00 00 64 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.318635, "kind": "uds", "direction": "rx", "data": "62 f1 a3 01 03 00 00 00 00 00 02 00 00 00 00 00 00 00 c8 00 00 00 64 00 00 00 00"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.318702, "kind": "uds", "direction": "tx", "data": "22 f1 a4"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.31987, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "03 22 f1 a4 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.366001, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "10 13 62 f1 a4 01 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.36708, "kind": "can", "direction": "tx", "can_id": "0x7E0", "data": "30 08 01 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.368357, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "21 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.368376, "kind": "can", "direction": "rx", "can_id": "0x7E8", "data": "22 00 00 00 00 00 00 00", "extended": false, "remote": false}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.368384, "kind": "uds", "direction": "rx", "data": "62 f1 a4 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"utc": "2026-10-04T12:42:04Z", "elapsed_s": 0.368435, "kind": "result", "state": "probe_complete", "dids": {"0xF1A0": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05", "0xF1A1": "01 00 01 00 00 00 00 02 01 46 00 00 00 00 00 9d", "0xF1A2": "01 00 00 00 00 00 00 00 00 00 00 00", "0xF1A3": "01 03 00 00 00 00 00 02 00 00 00 00 00 00 00 c8 00 00 00 64 00 00 00 00", "0xF1A4": "01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}, "flash_erased": false}

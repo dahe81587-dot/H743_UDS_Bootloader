@@ -1,0 +1,6 @@
+../Core/Src/boot_manager.c:27:6:BootManager_Init	7
+../Core/Src/boot_manager.c:69:6:BootManager_Task	3
+../Core/Src/boot_manager.c:91:6:BootManager_RequestStay	2
+../Core/Src/boot_manager.c:108:14:BootManager_GetState	1
+../Core/Src/boot_manager.c:122:10:BootManager_GetRequestReason	1
+../Core/Src/boot_manager.c:136:10:BootManager_GetResetStatus	1

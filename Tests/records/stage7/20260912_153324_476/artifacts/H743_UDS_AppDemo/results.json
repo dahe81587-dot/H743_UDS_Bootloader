@@ -1,0 +1,22 @@
+[
+  {
+    "Channel": "APP",
+    "Mode": "Debug",
+    "Status": "PASS",
+    "CSourceCount": 30,
+    "BinBytes": 19536,
+    "Warnings": 0,
+    "Elf": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_AppDemo\\Build\\Stage7\\Debug\\H743_UDS_AppDemo.elf",
+    "Map": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_AppDemo\\Build\\Stage7\\Debug\\H743_UDS_AppDemo.map"
+  },
+  {
+    "Channel": "APP",
+    "Mode": "Release",
+    "Status": "PASS",
+    "CSourceCount": 30,
+    "BinBytes": 11128,
+    "Warnings": 0,
+    "Elf": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_AppDemo\\Build\\Stage7\\Release\\H743_UDS_AppDemo.elf",
+    "Map": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_AppDemo\\Build\\Stage7\\Release\\H743_UDS_AppDemo.map"
+  }
+]

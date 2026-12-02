@@ -1,0 +1,6 @@
+Assertion failed!
+
+Program: E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\records\stage7\20260912_163612_727\test_stage7_cycle.exe
+File: E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\host\test_stage7_cycle.c, Line 315
+
+Expression: !ImageManager_IsVectorValid(word, 70U)

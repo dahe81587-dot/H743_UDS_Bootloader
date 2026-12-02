@@ -1,0 +1,15 @@
+ISO-TP host tests: PASS
+iso14229 boundary tests: PASS
+CRC32 and update-manager host tests: PASS
+Stage4 APP coordination tests: PASS
+APP diagnostic host cases: PASS
+C:\Users\XIEJIN~1\AppData\Local\Temp\cceArZXW.o: In function `UdsServer_OnRoutineControl':
+E:/postgraduate/10_Bootloader/H743_UDS_Bootloader/H743_UDS_Boot/App/Src/uds_server.c:632: undefined reference to `CanIf_ArmErasePendingResponse'
+C:\Users\XIEJIN~1\AppData\Local\Temp\cceArZXW.o: In function `UdsServer_Task':
+E:/postgraduate/10_Bootloader/H743_UDS_Bootloader/H743_UDS_Boot/App/Src/uds_server.c:846: undefined reference to `CanIf_ErasePendingResponseComplete'
+collect2.exe: error: ld returned 1 exit status
+Exception: E:\postgraduate\10_Bootloader\H743_UDS_Bootloader\Tests\host\run_stage6.ps1:55
+Line |
+  55 |  … CODE -ne 0) { throw "Legacy regression failed: $LASTEXITCODE" } # 历史功 …
+     |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Legacy regression failed: 1

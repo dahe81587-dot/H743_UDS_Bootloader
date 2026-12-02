@@ -1,0 +1,35 @@
+{
+  "upstreamCommit": "e9f34ce89480bfe613190a4bc3fc55d36964a628",
+  "previousRecords": "PATCHES.md",
+  "localPatches": [
+    {
+      "id": "P008",
+      "stage": 6,
+      "file": "iso14229.c",
+      "changes": [
+        "中央分派在读取SID前拒绝逻辑零长度（静默处理）与超出真实recv_buf的长度。",
+        "增加可选UDS_SERVER_REQUEST_VALIDATION前置校验钩子；仅H743构建桥安装精确服务格式门禁。"
+      ],
+      "tests": [
+        "test_stage6_uds.c",
+        "test_stage7_cycle.c"
+      ]
+    },
+    {
+      "id": "P009",
+      "stage": 6,
+      "file": "iso14229.c",
+      "changes": [
+        "0x36错误BSC返回WrongBlockSequenceCounter（NRC 0x73），而非RequestSequenceError（0x24）。"
+      ],
+      "tests": [
+        "test_stage6_uds.c"
+      ]
+    }
+  ],
+  "projectGlue": [
+    "Middleware/Port/Src/iso14229_vendor_build.c",
+    "Middleware/Port/Src/uds_request_guard.c"
+  ],
+  "license": "MIT；原文LICENSE保持不变。"
+}

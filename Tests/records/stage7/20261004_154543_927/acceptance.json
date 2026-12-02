@@ -1,0 +1,8 @@
+{
+  "Stage": 7,
+  "RunId": "20261004_154543_927",
+  "Status": "失败",
+  "FormalReleaseAllowed": false,
+  "Error": "regression_stage1_to6 failed: 1",
+  "CompletedChecks": []
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "Channel": "CAN_A",
+    "Mode": "Debug",
+    "Status": "PASS",
+    "CSourceCount": 42,
+    "BinBytes": 52156,
+    "Warnings": 0,
+    "Elf": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_A\\Debug\\H743_UDS_Boot.elf",
+    "Map": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_A\\Debug\\H743_UDS_Boot.map"
+  },
+  {
+    "Channel": "CAN_A",
+    "Mode": "Release",
+    "Status": "PASS",
+    "CSourceCount": 42,
+    "BinBytes": 29768,
+    "Warnings": 0,
+    "Elf": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_A\\Release\\H743_UDS_Boot.elf",
+    "Map": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_A\\Release\\H743_UDS_Boot.map"
+  },
+  {
+    "Channel": "CAN_B",
+    "Mode": "Debug",
+    "Status": "PASS",
+    "CSourceCount": 42,
+    "BinBytes": 52156,
+    "Warnings": 0,
+    "Elf": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_B\\Debug\\H743_UDS_Boot.elf",
+    "Map": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_B\\Debug\\H743_UDS_Boot.map"
+  },
+  {
+    "Channel": "CAN_B",
+    "Mode": "Release",
+    "Status": "PASS",
+    "CSourceCount": 42,
+    "BinBytes": 29768,
+    "Warnings": 0,
+    "Elf": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_B\\Release\\H743_UDS_Boot.elf",
+    "Map": "E:\\postgraduate\\10_Bootloader\\H743_UDS_Bootloader\\H743_UDS_Boot\\Build\\Stage6\\CAN_B\\Release\\H743_UDS_Boot.map"
+  }
+]
